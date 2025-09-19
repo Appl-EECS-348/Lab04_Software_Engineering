@@ -1,0 +1,59 @@
+<html>
+
+<head>
+    <h1>EECS 348 Lab Three Practice Two</h1>
+</head>
+
+
+<style>
+    #paragraph {
+        border-style: solid;
+        border-width: border;
+    }
+</style>
+
+<body>
+    <div id="paragraph">
+
+
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.<br>
+
+    </div>
+
+    <script type="text/javascript">
+        function alert_paragraph_color() {
+            
+            var r = document.getElementById("border_R").value;
+            var g = document.getElementById("border_G").value;
+            var b = document.getElementById("border_B").value;
+            
+            var pg_r = document.getElementById("pg_R").value;
+            var pg_g = document.getElementById("pg_G").value;
+            var pg_b = document.getElementById("pg_B").value;
+
+            var paragraph = document.getElementById("paragraph");
+            
+            paragraph.style.borderColor = `rgb(${r},${g},${b})`;
+
+            paragraph.style.color = `rgb(${r},${g},${b})`;
+
+            paragraph.style.color = `rgb(${pg_r},${pg_g},${pg_b})`;
+        }
+        function alert_border_width() {
+            var borderWidth = document.getElementById("border_width").value;
+            var paragraph = document.getElementById("paragraph");
+            paragraph.style.borderWidth = borderWidth + "px";
+        }
+    </script>
+    Border R(0-255): <input type="text" id="border_R" value=""> <br>
+    Border G(0-255): <input type="text" id="border_G" value=""> <br>
+    Border B(0-255): <input type="text" id="border_B" value=""> <br>
+    Border Width: <input type="text" id="border_width" value=""> <br>
+    <button onclick="alert_border_width()">Change the border width!</button> <br>
+    Paragraph R(0-255): <input type="text" id="pg_R" value=""> <br>
+    Paragraph G(0-255): <input type="text" id="pg_G" value=""> <br>
+    Paragraph B(0-255): <input type="text" id="pg_B" value=""> <br>
+    <button onclick="alert_paragraph_color()">Change the color!</button> <br>
+</body>
+
+</html>

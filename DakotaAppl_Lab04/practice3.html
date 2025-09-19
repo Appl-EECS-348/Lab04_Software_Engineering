@@ -1,0 +1,31 @@
+<html>
+
+<head>
+    <h1>EECS 348 Lab Three Practice Three</h1>
+</head>
+
+<script>
+    function validate() {
+        var pass1 = document.getElementById("pass1").value;
+        var pass2 = document.getElementById("pass2").value;
+
+        if (pass1.length < 8) {
+            alert("Passwords must be at least 8 characters long.");
+        } else if (pass1 == pass2) {
+            alert("Passwords match!");
+        } else {
+            alert("Passwords do not match.");
+        }
+    }
+</script>
+
+<body>
+    First Password: <input type="text" id="pass1" value=""> <br>
+    Second Password: <input type="text" id="pass2" value=""> <br>
+
+    <script type="text/javascript" src="functions.js"></script>
+    <button onclick="validate()">Validate Your Passwords</button> <br>
+</body>
+
+
+</html>
